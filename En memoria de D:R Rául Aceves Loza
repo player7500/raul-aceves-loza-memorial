@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Raúl Aceves Loza | Archivo Histórico</title>
+
+<style>
+body{
+    margin:0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background:#0b1220;
+    color:#e5e7eb;
+}
+
+header{
+    background: linear-gradient(135deg, #111827, #1f2937);
+    padding:80px 20px;
+    text-align:center;
+}
+
+header h1{
+    font-size:42px;
+    margin:0;
+}
+
+header p{
+    color:#9ca3af;
+    font-size:18px;
+    margin-top:10px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+section{
+    margin-bottom:60px;
+}
+
+h2{
+    border-left:4px solid #3b82f6;
+    padding-left:12px;
+    font-size:24px;
+}
+
+.card{
+    background:#111827;
+    padding:20px;
+    border-radius:12px;
+}
+
+.timeline{
+    border-left:3px solid #3b82f6;
+    padding-left:20px;
+}
+
+.event h3{
+    color:#60a5fa;
+    margin:0;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#111827;
+    color:#9ca3af;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Dr. Raúl Aceves Loza</h1>
+    <p>Médico · Servidor público · Legado familiar</p>
+</header>
+
+<div class="container">
+
+    <section>
+        <h2>Biografía</h2>
+        <div class="card">
+            <p>Médico mexicano dedicado al servicio de la salud en Jalisco.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Línea del tiempo</h2>
+        <div class="card">
+            <p>- Formación en medicina</p>
+            <p>- Inicio de carrera</p>
+            <p>- Desarrollo profesional</p>
+            <p>- Vida familiar</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Familia</h2>
+        <div class="card">
+            <p><b>Esposa:</b> María de Jesús Celis Orozco</p>
+            <p><b>Hijos:</b> Raúl Aceves Celis, Elvira Aceves Celis, Chilo Aceves Celis</p>
+            <p><b>Nieto:</b> Eduardo Haziel Díaz Aceves</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Legado</h2>
+        <div class="card">
+            <p>Su legado permanece en la memoria familiar y su contribución a la medicina.</p>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    Archivo histórico · Dr. Raúl Aceves Loza
+</footer>
+
+</body>
+</html>
